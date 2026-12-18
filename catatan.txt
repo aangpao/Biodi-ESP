@@ -1,0 +1,7 @@
+| Sensor       | Pin ESP32 | Keterangan         |
+| ------------ | --------- | ------------------ |
+| MPX5010DP    | GPIO 34   | ADC (tekanan)      |
+| MQ (Analog)  | GPIO 35   | ADC (gas)          |
+| MQ (Digital) | GPIO 27   | Optional threshold |
+| DS18B20      | GPIO 4    | 1-Wire             |
+| YS-F201      | GPIO 25   | Interrupt          |
